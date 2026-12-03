@@ -9,7 +9,7 @@ _Each mod is its own plugin. Install the ones you want, and leave the rest._
 ![TypeScript](https://img.shields.io/badge/typescript-9fb4ec?style=for-the-badge&logo=typescript&logoColor=10121c)
 ![Claude Code](https://img.shields.io/badge/claude_code_2.1.325+-b9a6e6?style=for-the-badge&logoColor=10121c)
 ![Nine mods](https://img.shields.io/badge/9_mods-e9a8b8?style=for-the-badge&logoColor=10121c)
-[![MIT licence](https://img.shields.io/badge/mit_licence-f3b48a?style=for-the-badge&logoColor=10121c)](LICENSE)
+[![CC BY-NC licence](https://img.shields.io/badge/cc_by--nc_licence-f3b48a?style=for-the-badge&logoColor=10121c)](LICENSE)
 
 <p align="center">
   <a href="#overview"><b>Overview</b></a> |
@@ -233,11 +233,11 @@ node --experimental-strip-types scripts/previews/render.mjs
 
 ## Licence
 
-MIT. See [LICENSE](LICENSE) and [TERMS.md](TERMS.md).
+CC BY-NC 4.0. You can fork, change, and share it with credit, but not for a commercial purpose. See [LICENSE](LICENSE) and [TERMS.md](TERMS.md).
 
 `make-colors.js` in each theme comes from the plugin kit of Claude Code. The kit
 tells a mod to copy that file and keep it as it is, so this project does not
-change it, and the MIT licence of this project does not cover it.
+change it, and the licence of this project does not cover it.
 
 Saltworks is not a product of Anthropic. Claude and Claude Code are names of
 Anthropic, and this project uses them only to say what the mods are for.
