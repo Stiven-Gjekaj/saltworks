@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Blocks an em-dash or an emoji that Claude adds to a file, and notes passive voice in prose files.",
   "author": { "name": "Stiven Gjekaj" },
-  "license": "MIT",
+  "license": "CC-BY-NC-4.0",
   "homepage": "https://github.com/Stiven-Gjekaj/saltworks",
   "keywords": ["style", "lint", "writing"],
   "userConfig": {

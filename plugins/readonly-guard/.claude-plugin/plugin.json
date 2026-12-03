@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Keeps folders that you name read only: Claude cannot edit, write, move or delete a file in them.",
   "author": { "name": "Stiven Gjekaj" },
-  "license": "MIT",
+  "license": "CC-BY-NC-4.0",
   "homepage": "https://github.com/Stiven-Gjekaj/saltworks",
   "keywords": ["files", "read-only", "guard"],
   "userConfig": {
