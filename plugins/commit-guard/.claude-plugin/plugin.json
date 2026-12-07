@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Blocks a git commit or a pull request text that breaks a rule: an attribution line, an em-dash, an emoji, a version in the subject, or the wrong git identity.",
   "author": { "name": "Stiven Gjekaj" },
-  "license": "CC-BY-NC-4.0",
+  "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/Stiven-Gjekaj/saltworks",
   "keywords": ["git", "commit", "guard"],
   "userConfig": {

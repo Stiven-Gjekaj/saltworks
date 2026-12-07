@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Blocks a recursive rm on a folder until Claude has listed that folder in the session, so it looks before it deletes.",
   "author": { "name": "Stiven Gjekaj" },
-  "license": "CC-BY-NC-4.0",
+  "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/Stiven-Gjekaj/saltworks",
   "keywords": ["files", "delete", "guard"]
 }

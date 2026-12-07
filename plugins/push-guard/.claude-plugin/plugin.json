@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "description": "Asks you before Claude runs git push, opens or merges a pull request, or makes a release or a repository.",
   "author": { "name": "Stiven Gjekaj" },
-  "license": "CC-BY-NC-4.0",
+  "license": "GPL-3.0-or-later",
   "homepage": "https://github.com/Stiven-Gjekaj/saltworks",
   "keywords": ["git", "push", "guard"],
   "userConfig": {
